@@ -1,0 +1,12 @@
+/*
+PERINGATAN:
+Script ini **TIDAK BOLEH DIPERJUALBELIKAN** dalam bentuk apa pun!
+
+╔══════════════════════════════════════════════╗
+║                INFORMASI SCRIPT           ║
+╠══════════════════════════════════════════════╣
+║ Version    : 0.0.1                       ║
+║ Developer  : Rizzbot             ║
+╚══════════════════════════════════════════════╝
+
+*/

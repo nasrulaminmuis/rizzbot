@@ -1,0 +1,47 @@
+plugins/ADMIN/add badword.js|Commands: ["addbadword"]|Commands: ["tambahbadword", "addbadword"]|add -> tambah
+plugins/ADMIN/add.js|Commands: ["add"]|Commands: ["tambah", "add"]|add -> tambah
+plugins/ADMIN/antilink.js|Commands: ['antilink']|Commands: ['antilink']|no mapping for antilink
+plugins/ADMIN/approve.js|Commands: ["approve"]|Commands: ["setujui", "approve"]|approve -> setujui
+plugins/ADMIN/ban.js|Commands: ["ban"]|Commands: ["blokir", "ban"]|ban -> blokir
+plugins/ADMIN/banfitur.js|Commands: ["banfitur"]|Commands: ["blokirfitur", "banfitur"]|ban -> blokir
+plugins/ADMIN/del badword.js|Commands: ["delbadword"]|Commands: ["hapusbadword", "delbadword"]|del -> hapus
+plugins/ADMIN/delete.js|Commands: ["del", "delete"]|Commands: ["hapus", "del", "delete"]|delete/del -> hapus
+plugins/ADMIN/demote all.js|Commands: ["demoteall"]|Commands: ["turunkansemua", "demoteall"]|demote -> turunkan
+plugins/ADMIN/demote.js|Commands: ["demote"]|Commands: ["turunkan", "demote"]|demote -> turunkan
+plugins/ADMIN/edit deskripsi.js|Commands: ["editdesk", "editdeskripsi"]|Commands: ["ubahdesk", "ubahdeskripsi", "editdesk", "editdeskripsi"]|edit -> ubah, description -> deskripsi
+plugins/ADMIN/edit subject.js|Commands: ["editsubjek", "editsubject", "editsubjeck", "editjudul"]|Commands: ["ubahjudul", "editsubjek", "editsubject", "editsubjeck", "editjudul"]|edit -> ubah, subject -> judul
+plugins/ADMIN/fixchat.js|Commands: ["fixchat"]|Commands: ["perbaiki-chat", "fixchat"]|fixchat -> perbaiki-chat
+plugins/ADMIN/gcsider.js|Commands: ['gcsider']|Commands: ['cek-sider', 'gcsider']|gcsider -> cek-sider
+plugins/ADMIN/giveaway.js|Commands: ["giveaway", "mulaigiveaway"]|Commands: ["hadiah", "giveaway", "mulaigiveaway"]|giveaway -> hadiah
+plugins/ADMIN/grub open close.js|Commands: ["grub", "group", "grup", "groub", "gc"]|Commands: ["grub", "group", "grup", "groub", "gc"]|no mapping
+plugins/ADMIN/hidetag.js|Commands: ['hidetag', 'h', 'hidetak']|Commands: ['tag-sembunyi', 'hidetag', 'h', 'hidetak']|hidetag -> tag-sembunyi
+plugins/ADMIN/kick.js|Commands: ["kick"]|Commands: ["tendang", "kick"]|kick -> tendang
+plugins/ADMIN/kicksider.js|Commands: ["kicksider"]|Commands: ["tendang-sider", "kicksider"]|kicksider -> tendang-sider
+plugins/ADMIN/list absen.js|Commands: ["listabsen"]|Commands: ["daftarabsen", "listabsen"]|list -> daftar
+plugins/ADMIN/list admin.js|Commands: ["listadmin"]|Commands: ["daftaradmin", "listadmin"]|list -> daftar
+plugins/ADMIN/list alluser.js|Commands: ["listalluser"]|Commands: ["daftaralluser", "listalluser"]|list -> daftar
+plugins/ADMIN/list member.js|Commands: ["listmember"]|Commands: ["daftarmember", "listmember"]|list -> daftar
+plugins/ADMIN/list noabsen.js|Commands: ["listnoabsen"]|Commands: ["daftarnoabsen", "listnoabsen"]|list -> daftar
+plugins/ADMIN/listban.js|Commands: ["listban"]|Commands: ["daftarblokir", "listban"]|list -> daftar, ban -> blokir
+plugins/ADMIN/mute.js|Commands: ["mute", "unmute"]|Commands: ["senyap", "buka-senyap", "mute", "unmute"]|mute -> senyap, unmute -> buka-senyap
+plugins/ADMIN/off.js|Commands: ['off']|Commands: ['matikan', 'off']|off -> matikan
+plugins/ADMIN/on.js|Commands: ['on']|Commands: ['hidupkan', 'on']|on -> hidupkan
+plugins/ADMIN/promote all.js|Commands: ["promoteall"]|Commands: ["naikkansemua", "promoteall"]|promote -> naikkan
+plugins/ADMIN/promote.js|Commands: ["promote"]|Commands: ["naikkan", "promote"]|promote -> naikkan
+plugins/ADMIN/resetgc.js|Commands: ["resetgc"]|Commands: ["atur-ulang-gc", "resetgc"]|reset -> atur-ulang
+plugins/ADMIN/set demote.js|Commands: ["setdemote"]|Commands: ["set-turunkan", "setdemote"]|demote -> turunkan
+plugins/ADMIN/set left.js|Commands: ["setleft"]|Commands: ["set-keluar", "setleft"]|no mapping but set-keluar is intuitive
+plugins/ADMIN/set promote.js|Commands: ["setpromote"]|Commands: ["set-naikkan", "setpromote"]|promote -> naikkan
+plugins/ADMIN/set templatelist.js|Commands: ["settemplatelist", "templatelist"]|Commands: ["set-daftar-template", "settemplatelist", "templatelist"]|list -> daftar
+plugins/ADMIN/set templatewelcome.js|Commands: ["settemplatewelcome", "templatewelcome"]|Commands: ["set-selamat-datang-template", "settemplatewelcome", "templatewelcome"]|no mapping but intuitive
+plugins/ADMIN/set welcome.js|Commands: ["setwelcome"]|Commands: ["set-selamat-datang", "setwelcome"]|no mapping but intuitive
+plugins/ADMIN/setclosegc.js|Commands: ["setclosegc"]|Commands: ["set-tutup-gc", "setclosegc"]|no mapping but intuitive
+plugins/ADMIN/setopengc.js|Commands: ["setopengc"]|Commands: ["set-buka-gc", "setopengc"]|no mapping but intuitive
+plugins/ADMIN/setpp grub.js|Commands: ["setppgc", "setppgroub", "setppgrub", "setppgroup", "setppgrup"]|Commands: ["setppgc", "setppgroub", "setppgrub", "setppgroup", "setppgrup"]|no mapping
+plugins/ADMIN/slr.js|Commands: ["slr"]|Commands: ["slr"]|no mapping
+plugins/ADMIN/tag all.js|Commands: ["tagall"]|Commands: ["tag-semua", "tagall"]|tagall -> tag-semua
+plugins/ADMIN/top.js|Commands: ["top"]|Commands: ["peringkat", "top"]|top -> peringkat
+plugins/ADMIN/total chat - reset.js|Commands: ["resettotalchat"]|Commands: ["atur-ulang-totalchat", "resettotalchat"]|reset -> atur-ulang
+plugins/ADMIN/total chat.js|Commands: ["totalchat"]|Commands: ["totalchat"]|no mapping
+plugins/ADMIN/unban.js|Commands: ["unban"]|Commands: ["buka-blokir", "unban"]|unban -> buka-blokir
+plugins/ADMIN/unbanfitur.js|Commands: ["unbanfitur"]|Commands: ["buka-blokirfitur", "unbanfitur"]|unban -> buka-blokir
